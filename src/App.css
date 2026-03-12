@@ -1,0 +1,5 @@
+.app {
+background-image: linear-gradient(to bottom , rgba(0,0,0,.3) ,rgba(0,0,0,.3) ) , url('./assets/images/image.png');
+background-size: cover;
+background-position: center;
+}
